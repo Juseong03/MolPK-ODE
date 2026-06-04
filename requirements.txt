@@ -1,0 +1,14 @@
+torch>=2.1.0
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+matplotlib>=3.7.0
+rdkit>=2023.3.0
+
+# Optional: required only for LODO molecular representation benchmarks
+# ChemBERTa
+transformers>=4.30.0
+
+# Uni-Mol (install separately: pip install unimol-tools)
+# unimol-tools>=0.1.5
